@@ -1,0 +1,58 @@
+/*
+|------------------------------------------------
+| 💡 SOLUCIÓN DEL ERROR: Usando la sintaxis que funcionaba antes
+|------------------------------------------------
+*/
+@import "tailwindcss"; 
+
+/*
+|------------------------------------------------
+| 🎨 TEMAS DE DISEÑO ESTÉTICO: OSCURO UNIFORME (FINAL Y COMPATIBLE)
+|------------------------------------------------
+| Fondo oscuro (#1F2937) para Header y Sidebar.
+*/
+
+@theme {
+  /* ===============================
+  🏢 Colores Corporativos 
+  =============================== */
+  --color-azul-corporativo: #1003A3; 
+  --color-naranja-corporativo: #F7A807;
+
+  /* ===============================
+  🎨 Paleta General del Sistema
+  =============================== */
+  --color-text-light: #F9FAFB; /* Texto principal blanco/claro */
+  --color-background: #F4F7FC; /* Contenido principal (Dashboard) claro */
+
+  /* ===============================
+  🧩 Colores de Layout (TODO OSCURO)
+  =============================== */
+  --color-dark-fondo: #1F2937; /* Gris muy oscuro/casi negro */
+  
+  /* Header: Oscuro */
+  --color-header-bg: var(--color-dark-fondo);
+  --color-header-text: var(--color-text-light);
+  
+  /* Sidebar: Oscuro */
+  --color-sidebar-bg: var(--color-dark-fondo);
+  --color-sidebar-text: #D1D5DB; /* Gris claro para enlaces inactivos */
+  --color-sidebar-text-active: var(--color-text-light); /* Blanco puro para enlace activo */
+  --color-sidebar-border: #374151; /* Borde sutil más oscuro */
+
+  /* ===============================
+  🔤 Tipografía
+  =============================== */
+  --font-body: "Inter", sans-serif;
+}
+
+/*
+|------------------------------------------------
+| 🌐 ESTILOS BASE GLOBALES
+|------------------------------------------------
+*/
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: #1F2937; /* El contenido usa texto oscuro sobre fondo claro */
+}
